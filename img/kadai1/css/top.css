@@ -1,0 +1,93 @@
+@charset "UTF-8";
+
+.ranking {
+  background-color: #ffed58;
+  clip-path: polygon(0 0, 100% 20%, 100% 80%, 0 100%);
+  padding: 120px 0;
+}
+
+/*-------------------------------------------
+dream
+-------------------------------------------*/
+.dream {
+  background-color: #58ff8a;
+  clip-path: polygon(0 20%, 100% 0, 100% 100%, 0 80%);
+  padding: 120px 0;
+  margin: -80px 0 80px;
+}
+.blog{
+  background-color:#6ec8ff;
+  clip-path: polygon(0 0,100% 20%,100% 80%,0 100%);
+  padding:120px 0;
+  margin-top:-80px;
+}
+/*-------------------------------------------
+Service Price 共通
+-------------------------------------------*/
+.ranking-dream-item {
+  display: flex;
+}
+
+.ranking-dream-item .text {
+  width: 100%;
+  background-color: #fff;
+  padding: 20px 30px;
+}
+.ranking-dream-item .text .section-title-l {
+  margin-bottom: 20px;
+}
+.ranking-dream-item .text .section-title-l .en {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.ranking-dream-item .text .section-title-l .ja {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+}
+.ranking-dream-item .description {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+.ranking-dream-item .btn {
+  background-color: #000;
+  color: #fff;
+  display: inline-block;
+  font-size: 14px;
+  padding: 10px 30px;
+  position: relative;
+  border-radius: 10pt;
+}
+.ranking-dream-item .btn::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-top: solid 2px #fff;
+  border-right: solid 2px #fff;
+  transform: rotate(45deg);
+  position: absolute;
+  top: 18px;
+  right: 18px;
+}
+
+@media screen and (max-width:767px){
+
+  .mainvisual{
+    clip-path: polygon(0 0, 100% 0 , 100% 90%, 0 100%);
+    padding:50px 0 90px;
+  }
+  .mainvisual .inner{
+    flex-direction: column;
+  }
+  .mainvisual .text .catchphrase{
+    font-size:32px;
+    margin-bottom:10px;
+  }
+  .mainvisual .text .description{
+    font-size:14px;
+    margin-bottom:30px;
+  }
+}

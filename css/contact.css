@@ -1,0 +1,90 @@
+@charset "UTF-8";
+.simple-form {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #fff8cc;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 32px;
+  color: #a8c62f;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.simple-form p {
+  margin-bottom: 24px;
+}
+
+.simple-form label {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.simple-form input[type="text"],
+.simple-form input[type="email"],
+.simple-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #fff;
+  font-size: 16px;
+}
+
+.simple-form textarea {
+  height: 160px;
+  resize: vertical;
+}
+
+.form-btn {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.form-btn input {
+  background-color: #c26796;
+  color: #fff;
+  border: none;
+  padding: 14px 50px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-btn input:hover {
+  opacity: 0.8;
+}
+.page-header {
+  margin-bottom: 60px;
+}
+
+
+@media screen and (max-width: 767px) {
+  .simple-form {
+    margin: 50px 20px;
+    padding: 25px 20px;
+  }
+
+  .form-title {
+    font-size: 26px;
+  }
+
+  .simple-form input[type="text"],
+  .simple-form input[type="email"],
+  .simple-form textarea {
+    font-size: 15px;
+  }
+
+  .form-btn input {
+    width: 100%;
+    padding: 14px 0;
+  }
+}

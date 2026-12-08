@@ -1,0 +1,417 @@
+
+/* ==========================
+   BLOG PAGE
+========================== */
+
+body {
+  color: #333b34;
+  background: #fff;
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: bottom;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-right: 30px;
+  padding-left: 30px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 90px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  background: #fff;
+}
+
+#header .logo {
+  margin: 0;
+  line-height: 1;
+}
+
+#header .logo img {
+  display: block;
+  width: 150px;
+  max-height: 55px;
+  object-fit: contain;
+}
+
+#header .menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#header .menu a {
+  position: relative;
+  display: inline-block;
+  padding: 8px 0;
+  color: #39473b;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+#header .menu a::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: #829b7e;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+#header .menu a:hover::after {
+  transform: scaleX(1);
+}
+
+/* ハンバーガー：PCでは非表示 */
+.hamburger {
+  display: none;
+}
+
+/* ==========================
+   PAGE HEADER
+========================== */
+
+.page-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  margin-bottom: 75px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f3f5ef, #e8eee5);
+}
+
+.page-header::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: rgba(67, 91, 68, 0.045);
+  content: "BLOG";
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(120px, 22vw, 280px);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+}
+
+.page-header::after {
+  position: absolute;
+  right: 12%;
+  bottom: -100px;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(80, 108, 81, 0.2);
+  border-radius: 50%;
+  content: "";
+}
+
+.page-title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  text-align: center;
+}
+
+.page-title .en {
+  color: #354b3a;
+  font-family: "Roboto", sans-serif;
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+/* ==========================
+   BLOG CONTENT
+========================== */
+
+.blog-content {
+  max-width: 850px;
+  margin: 0 auto 110px;
+  padding: 50px;
+  background: #fff;
+  border: 1px solid #e8ebe5;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(38, 54, 38, 0.06);
+}
+
+.blog-content h2 {
+  margin: 0 0 30px;
+  padding-bottom: 20px;
+  color: #354b3a;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.6;
+  border-bottom: 1px solid #e5e9e1;
+}
+
+.blog-content h2::before {
+  display: block;
+  width: 45px;
+  height: 4px;
+  margin-bottom: 20px;
+  background: #829b7e;
+  border-radius: 5px;
+  content: "";
+}
+
+.blog-content p {
+  position: relative;
+  margin: 0 0 16px;
+  padding: 20px 24px 20px 45px;
+  color: #555d55;
+  font-size: 15px;
+  line-height: 1.9;
+  letter-spacing: 0.03em;
+  background: #f7f8f5;
+  border-radius: 7px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.blog-content p::before {
+  position: absolute;
+  top: 30px;
+  left: 22px;
+  width: 7px;
+  height: 7px;
+  background: #829b7e;
+  border-radius: 50%;
+  content: "";
+}
+
+.blog-content p:hover {
+  background: #edf1e9;
+  transform: translateX(4px);
+}
+
+.blog-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+#footer {
+  padding: 55px 0 20px;
+  color: #fff;
+  background: #303d32;
+}
+
+#footer .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding-bottom: 35px;
+}
+
+#footer .logo {
+  margin: 0;
+}
+
+#footer .logo img {
+  display: block;
+  width: 140px;
+  max-height: 55px;
+  object-fit: contain;
+}
+
+#footer .menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#footer .menu a {
+  color: #e7ece5;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
+
+#footer .menu a:hover {
+  color: #b9d0b2;
+}
+
+#footer .copyright {
+  margin: 0;
+  padding: 20px 15px 0;
+  color: #c5cec4;
+  font-family: "Roboto", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+/* ==========================
+   TABLET & MOBILE
+========================== */
+
+@media screen and (max-width: 768px) {
+  .wrapper {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  /* ヘッダー */
+  #header {
+    position: relative;
+    z-index: 10;
+    min-height: 75px;
+  }
+
+  #header .logo img {
+    width: 125px;
+  }
+
+  #header .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+  }
+
+  #header .hamburger span {
+    display: block;
+    width: 28px;
+    height: 2px;
+    background: #354b3a;
+  }
+
+  #header .navi {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.06);
+  }
+
+  #header .navi.active {
+    display: block;
+  }
+
+  #header .menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  #header .menu a {
+    display: block;
+    padding: 12px 5px;
+    border-bottom: 1px solid #edf0e9;
+  }
+
+  /* ページタイトル */
+  .page-header {
+    min-height: 210px;
+    margin-bottom: 40px;
+  }
+
+  .page-title .en {
+    font-size: 46px;
+  }
+
+  /* 本文 */
+  .blog-content {
+    width: calc(100% - 32px);
+    margin-bottom: 65px;
+    padding: 28px 20px;
+    border-radius: 10px;
+  }
+
+  .blog-content h2 {
+    margin-bottom: 22px;
+    font-size: 21px;
+  }
+
+  .blog-content p {
+    padding: 16px 15px 16px 35px;
+    font-size: 14px;
+  }
+
+  .blog-content p::before {
+    top: 24px;
+    left: 15px;
+  }
+
+  /* フッター */
+  #footer {
+    padding-top: 40px;
+  }
+
+  #footer .inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  #footer .menu {
+    gap: 22px;
+  }
+}
+
+/* 小さいスマホ */
+@media screen and (max-width: 480px) {
+  .page-header {
+    min-height: 180px;
+  }
+
+  .page-title .en {
+    font-size: 38px;
+  }
+
+  .blog-content {
+    padding: 24px 16px;
+  }
+
+  .blog-content h2 {
+    font-size: 19px;
+  }
+
+  #footer .menu {
+    gap: 18px;
+  }
+}
